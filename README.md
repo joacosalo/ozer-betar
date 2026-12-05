@@ -7,7 +7,7 @@ No está pensada para que la usen los janijim: ellos reciben el contenido a trav
 ## Fuentes
 
 - **Mishnat Betar — Ideario de Betar Uruguay** (Beta 3.2, Joaquín Salomón). Tiene prioridad en todo lo ideológico.
-- **El Libro Azul de Betar.** Se usa para historia y contexto, y como complemento donde Mishnat Betar no llega.
+- **El Libro Azul de Betar** (capítulos 2, 4, 7, 8, 9 y 10). Se usa para historia y contexto, y como complemento donde Mishnat Betar no llega.
 
 Si las dos fuentes se contradicen en algo ideológico, vale lo que dice Mishnat Betar. Si ninguna de las dos cubre una pregunta, el asistente lo dice.
 
@@ -23,4 +23,4 @@ Preguntale directamente, por ejemplo:
 
 ## Actualizar las fuentes
 
-Los textos están en `skills/ozer-betar/references/`. El Libro Azul está dividido en un archivo por capítulo dentro de `libro-azul/`. Cuando salga una versión nueva de Mishnat Betar, hay que reemplazar `mishnat-betar.md` (y actualizar `indice.md`).
+Los textos están en `skills/ozer-betar/references/`. Del Libro Azul se incluyen seis capítulos (uno por archivo en `libro-azul/`), por el límite de 500 KB de texto del directorio. Cuando salga una versión nueva de Mishnat Betar, hay que reemplazar `mishnat-betar.md` (y actualizar `indice.md`).
