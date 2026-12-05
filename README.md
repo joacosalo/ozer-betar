@@ -1,7 +1,5 @@
 # Ozer Betar
 
-![Ozer Betar](assets/logo.png)
-
 Herramienta para los educadores de Betar Uruguay: madrijim, bogrim y la Hanagá, mayores de 18. Responde consultas sobre la ideología y la historia de Betar (Ruaj Betarí, Jabotinsky, símbolos, Shoá, conflicto árabe-israelí) y ayuda a preparar peulot, sijot y material educativo.
 
 No está pensada para que la usen los janijim: ellos reciben el contenido a través de su madrij, en la peulá.
