@@ -1,6 +1,6 @@
 {
   "name": "betar-uruguay",
-  "description": "Plugins de Betar Uruguay",
+  "description": "Plugins de Joaquín Salomón",
   "owner": {
     "name": "Joaquín Salomón"
   },
@@ -8,7 +8,7 @@
     {
       "name": "ozer-betar",
       "source": "./",
-      "description": "Ozer Betar: herramienta para madrijim, bogrim y la Hanagá de Betar Uruguay (mayores de 18). Responde consultas sobre la ideología de Betar y ayuda a preparar peulot, basándose en Mishnat Betar y el Libro Azul. En temas ideológicos, Mishnat Betar tiene prioridad."
+      "description": "Herramienta creada por Joaquín Salomón para educadores de Betar (madrijim, bogrim y Hanagá, mayores de 18). Responde consultas sobre la ideología de Betar y ayuda a preparar peulot, basándose en Mishnat Betar y el Libro Azul."
     }
   ]
 }
